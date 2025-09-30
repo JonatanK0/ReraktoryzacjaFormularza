@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">RefraktoryzacjaFormularza</string>
+    <string name="title_register">Rejestruj konto</string>
+    <string name="label_email">Podaj e-mail:</string>
+    <string name="label_password">Podaj hasło:</string>
+    <string name="label_repeat_password">Powtórz hasło:</string>
+    <string name="button_confirm">Zatwierdź</string>
+    <string name="author">Autor Jonatan Kozłowski</string>
+    <string name="header_1">Nagłówek 1</string>
+    <string name="header_2">Nagłówek 2</string>
+    <string name="header_3">Nagłówek 3</string>
+    <string name="error_message">Wystąpił nieoczekiwany błąd.</string>
+</resources>
